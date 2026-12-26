@@ -1,7 +1,7 @@
-Gizlilik Politikası / Privacy Policy — Kelimo (akd.app)
+Gizlilik Politikası / Privacy Policy — Kelimo (com.akadir.kelimo_app)
 
 Son Güncelleme / Last Updated: 2026-12-23
-Uygulama / Application: Kelimo (akd.app)
+Uygulama / Application: Kelimo (com.akadir.kelimo_app)
 Geliştirici / Developer: AKD Apps
 İletişim / Contact: destek703@gmail.com
 
@@ -53,7 +53,7 @@ Bu politika güncellendiğinde en üstteki tarih yenilenir. Sorularınız için 
 
 English — Privacy Policy
 
-Kelimo (akd.app) is an offline-first, ad-free, tracker-free English vocabulary learning app for Android. We respect your privacy and only process data strictly needed for user-initiated features.
+Kelimo (com.akadir.kelimo_app) is an offline-first, ad-free, tracker-free English vocabulary learning app for Android. We respect your privacy and only process data strictly needed for user-initiated features.
 
 1. Local On-Device Data (100% Offline)
 
